@@ -19,7 +19,9 @@ The computer randomly chooses Snake, Water, or Gun, and you also make your choic
 
 ## What You Need
 
-- Python 3 installed on your system  
+- Python 3 installed on your system
+  
+https://github.com/user-attachments/assets/6ed11464-ad0b-4031-9716-4d681e642d46
 
 ## How to Run It
 
@@ -29,4 +31,4 @@ The computer randomly chooses Snake, Water, or Gun, and you also make your choic
 
 ```bash
 python snake_water_gun.py
-https://github.com/user-attachments/assets/6ed11464-ad0b-4031-9716-4d681e642d46
+
